@@ -152,3 +152,18 @@ footer {
     margin-top: 30px;
     color: #777;
 }
+
+#text-display span.correct{
+    color:white;
+
+}
+
+#text-disply span.wrong{
+    color:red;
+
+}
+
+#text-display span.current{
+    border-left:2px solid white;
+}
+

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Typing Speed Test</h1>
+        <p>Test how fast and accurately you can type.</p>
+    </header>
+
+    <main>
+        <section class="top-bar">
+            <div class="time-options">
+                <button class="time-btn active" data-time="15">15s</button>
+                <button class="time-btn" data-time="30">30s</button>
+                <button class="time-btn" data-time="60">60s</button>
+            </div>
+
+            <button id="restart-btn">Restart</button>
+        </section>
+
+        <section class="stats">
+            <div class="stat">
+                <span>Time</span>
+                <strong id="time">15</strong>
+            </div>
+
+            <div class="stat">
+                <span>WPM</span>
+                <strong id="wpm">0</strong>
+            </div>
+
+            <div class="stat">
+                <span>Accuracy</span>
+                <strong id="accuracy">100%</strong>
+            </div>
+        </section>
+
+        <section class="typing-box">
+            <div id="text-display"></div>
+
+            <textarea
+                id="typing-input"
+                placeholder="Click here and start typing..."
+                spellcheck="false"
+                autocomplete="off"
+                autocorrect="off"
+                autocapitalize="off"
+            ></textarea>
+        </section>
+
+        <section class="result" id="result">
+            <h2>Test Complete!</h2>
+
+            <div class="result-stats">
+                <div>
+                    <span>WPM</span>
+                    <strong id="final-wpm">0</strong>
+                </div>
+
+                <div>
+                    <span>Accuracy</span>
+                    <strong id="final-accuracy">0%</strong>
+                </div>
+
+                <div>
+                    <span>Best WPM</span>
+                    <strong id="best-wpm">0</strong>
+                </div>
+            </div>
+
+            <button id="try-again-btn">Try Again</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Type fast. Type accurately.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

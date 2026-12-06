@@ -2,6 +2,8 @@
 
 Speedster is an webapp where you can vheck you typing spped and accuracy.
 
+https://red0x-106.github.io/Speedster/
+
 <img width="1919" height="903" alt="image" src="https://github.com/user-attachments/assets/6baa5bdc-a413-40f5-8580-30aa64eaaa3b" />
 
 
